@@ -2,5 +2,18 @@
 *.class
 out/
 
-# VS Code settings
+# Log files
+*.log
+
+# IDE settings
 .vscode/
+
+# Java archives
+*.jar
+*.war
+*.nar
+*.ear
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
